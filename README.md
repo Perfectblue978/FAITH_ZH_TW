@@ -38,3 +38,7 @@
 
 ### 製作
 繁中漢化　Perfectblue & Codex
+
+## GameMaker 漢化 Skill
+
+[GameMaker 漢化 Skill](skills/gamemaker-localization/SKILL.md) 彙整 GameMaker 遊戲的漢化可行性驗證、文本與字型處理、實機驗收及差分補丁交付流程，可用於規劃新案或接手既有漢化。
