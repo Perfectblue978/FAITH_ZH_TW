@@ -8,7 +8,7 @@
 
 ## 下載與安裝
 
-玩家版檔名為 `FAITH_ZH_TW_Player_D06_25416947_V2.zip`。Release 附件尚待上傳。附件的 SHA-256 見 [SHA256SUMS.txt](SHA256SUMS.txt)。
+請從 [Releases](https://github.com/Perfectblue978/FAITH_ZH_TW/releases) 下載玩家版 `FAITH_ZH_TW_Player_D06_25416947_V2.zip`。附件提供後，可依 [SHA256SUMS.txt](SHA256SUMS.txt) 核對 SHA-256。
 
 1. 關閉遊戲，建議先自行備份存檔及設定。若使用其他模組，請先還原乾淨的支援版本。
 2. 將 ZIP 內所有檔案與資料夾完整解壓至 FAITH 遊戲目錄，與 `FAITH.exe`、`data.win` 放在同一層。
