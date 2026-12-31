@@ -4,7 +4,7 @@
 
 - 支援版本為 Steam v1.7，Build 25416947（Windows）。
 - [Steam 遊戲頁](https://store.steampowered.com/app/1179080/FAITH_The_Unholy_Trinity/)
-- [開發者訪談](https://www.gamespark.jp/article/2022/11/25/124739.html)曾談及歡迎免費志願翻譯。此訪談不代表本補丁已取得個別正式授權。
+- [開發者訪談](https://www.gamespark.jp/article/2022/11/25/124739.html)曾談及歡迎免費志願翻譯。本補丁為非官方製作。
 
 ## 下載與安裝
 
