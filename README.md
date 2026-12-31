@@ -36,4 +36,5 @@
 
 自製安裝器原始碼位於 [src](src/)，建置方式見 [建置說明](docs/build.md)。第三方元件及字形授權見 [第三方通知](THIRD_PARTY_NOTICES.md) 與 [licenses](licenses/)。遊戲內容權利屬原權利人。
 
+### 製作
 繁中漢化　Perfectblue & Codex
